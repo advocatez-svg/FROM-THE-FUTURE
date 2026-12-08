@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "areas": [
   {
    "name": "عبدون"
@@ -13,24 +13,24 @@
     "q3_monthly_per_sqm": 7.42
    },
    "regular": {
-    "sample_size": 64,
+    "sample_size": 63,
     "median_monthly_per_sqm": 4.17,
-    "q1_monthly_per_sqm": 3.56,
-    "q3_monthly_per_sqm": 5.22
+    "q1_monthly_per_sqm": 3.55,
+    "q3_monthly_per_sqm": 5.23
    }
   },
   {
    "name": "دير غبار",
    "furnished": {
-    "sample_size": 59,
-    "median_monthly_per_sqm": 6.0,
-    "q1_monthly_per_sqm": 5.0,
-    "q3_monthly_per_sqm": 6.94
+    "sample_size": 60,
+    "median_monthly_per_sqm": 5.97,
+    "q1_monthly_per_sqm": 4.98,
+    "q3_monthly_per_sqm": 6.89
    },
    "regular": {
-    "sample_size": 92,
+    "sample_size": 91,
     "median_monthly_per_sqm": 5.21,
-    "q1_monthly_per_sqm": 3.76,
+    "q1_monthly_per_sqm": 3.74,
     "q3_monthly_per_sqm": 7.14
    }
   },
@@ -43,10 +43,10 @@
     "q3_monthly_per_sqm": 6.5
    },
    "regular": {
-    "sample_size": 105,
+    "sample_size": 100,
     "median_monthly_per_sqm": 3.33,
-    "q1_monthly_per_sqm": 2.78,
-    "q3_monthly_per_sqm": 3.95
+    "q1_monthly_per_sqm": 2.82,
+    "q3_monthly_per_sqm": 3.99
    }
   },
   {
@@ -58,10 +58,10 @@
     "q3_monthly_per_sqm": 6.19
    },
    "regular": {
-    "sample_size": 29,
-    "median_monthly_per_sqm": 3.33,
-    "q1_monthly_per_sqm": 2.81,
-    "q3_monthly_per_sqm": 4.29
+    "sample_size": 27,
+    "median_monthly_per_sqm": 3.45,
+    "q1_monthly_per_sqm": 2.79,
+    "q3_monthly_per_sqm": 4.37
    }
   },
   {
@@ -110,10 +110,10 @@
    }
   }
  ],
- "total_listings": 659,
- "furnished_count": 188,
+ "total_listings": 657,
+ "furnished_count": 189,
  "unfurnished_count": 6,
- "regular_count": 471,
- "unknown_furnishing_count": 465,
+ "regular_count": 468,
+ "unknown_furnishing_count": 462,
  "top_per_type": 10
 }

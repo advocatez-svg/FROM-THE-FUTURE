@@ -102,7 +102,7 @@
   "url": "https://www.bayut.jo/en/property/details-AD13428.html",
   "advertiser_type": "وسيط / منصة عقارية",
   "monthly_price_per_sqm": 4.0,
-  "reference_monthly_rent": 600.0,
+  "reference_monthly_rent": 597.0,
   "difference_from_reference_pct": -33,
   "outlier_warning": false,
   "value_label": "🟢 فرصة إيجار"
@@ -138,7 +138,7 @@
   "url": "https://www.bayut.jo/en/property/details-QE1852221.html",
   "advertiser_type": "وسيط / منصة عقارية",
   "monthly_price_per_sqm": 4.12,
-  "reference_monthly_rent": 510.0,
+  "reference_monthly_rent": 507.45,
   "difference_from_reference_pct": -31,
   "outlier_warning": false,
   "value_label": "🟢 فرصة إيجار"
@@ -156,8 +156,8 @@
   "url": "https://www.bayut.jo/en/property/details-QA2952021.html",
   "advertiser_type": "وسيط / منصة عقارية",
   "monthly_price_per_sqm": 4.17,
-  "reference_monthly_rent": 1560.0,
-  "difference_from_reference_pct": -31,
+  "reference_monthly_rent": 1552.2,
+  "difference_from_reference_pct": -30,
   "outlier_warning": false,
   "value_label": "🟢 فرصة إيجار"
  },
@@ -174,8 +174,8 @@
   "url": "https://www.bayut.jo/en/property/details-qa26920214.html",
   "advertiser_type": "وسيط / منصة عقارية",
   "monthly_price_per_sqm": 4.17,
-  "reference_monthly_rent": 1920.0,
-  "difference_from_reference_pct": -31,
+  "reference_monthly_rent": 1910.4,
+  "difference_from_reference_pct": -30,
   "outlier_warning": false,
   "value_label": "🟢 فرصة إيجار"
  }
