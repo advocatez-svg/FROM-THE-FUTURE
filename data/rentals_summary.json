@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "areas": [
   {
    "name": "عبدون"
@@ -43,10 +43,10 @@
     "q3_monthly_per_sqm": 6.5
    },
    "regular": {
-    "sample_size": 98,
+    "sample_size": 97,
     "median_monthly_per_sqm": 3.33,
-    "q1_monthly_per_sqm": 2.79,
-    "q3_monthly_per_sqm": 4.0
+    "q1_monthly_per_sqm": 2.84,
+    "q3_monthly_per_sqm": 4.01
    }
   },
   {
