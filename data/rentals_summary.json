@@ -13,10 +13,10 @@
     "q3_monthly_per_sqm": 7.42
    },
    "regular": {
-    "sample_size": 63,
+    "sample_size": 62,
     "median_monthly_per_sqm": 4.17,
     "q1_monthly_per_sqm": 3.55,
-    "q3_monthly_per_sqm": 5.23
+    "q3_monthly_per_sqm": 5.25
    }
   },
   {
@@ -110,10 +110,10 @@
    }
   }
  ],
- "total_listings": 646,
+ "total_listings": 645,
  "furnished_count": 190,
  "unfurnished_count": 6,
- "regular_count": 456,
- "unknown_furnishing_count": 450,
+ "regular_count": 455,
+ "unknown_furnishing_count": 449,
  "top_per_type": 10
 }
