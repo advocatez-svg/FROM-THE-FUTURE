@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "areas": [
   {
    "name": "عبدون"
@@ -37,16 +37,16 @@
   {
    "name": "خلدا",
    "furnished": {
-    "sample_size": 34,
-    "median_monthly_per_sqm": 4.91,
-    "q1_monthly_per_sqm": 3.79,
-    "q3_monthly_per_sqm": 6.5
+    "sample_size": 35,
+    "median_monthly_per_sqm": 4.82,
+    "q1_monthly_per_sqm": 3.71,
+    "q3_monthly_per_sqm": 6.33
    },
    "regular": {
-    "sample_size": 96,
+    "sample_size": 95,
     "median_monthly_per_sqm": 3.33,
-    "q1_monthly_per_sqm": 2.83,
-    "q3_monthly_per_sqm": 3.99
+    "q1_monthly_per_sqm": 2.81,
+    "q3_monthly_per_sqm": 4.0
    }
   },
   {
@@ -111,9 +111,9 @@
   }
  ],
  "total_listings": 646,
- "furnished_count": 190,
+ "furnished_count": 191,
  "unfurnished_count": 6,
- "regular_count": 456,
- "unknown_furnishing_count": 450,
+ "regular_count": 455,
+ "unknown_furnishing_count": 449,
  "top_per_type": 10
 }
