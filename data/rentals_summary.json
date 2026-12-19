@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "areas": [
   {
    "name": "عبدون"
@@ -13,10 +13,10 @@
     "q3_monthly_per_sqm": 7.42
    },
    "regular": {
-    "sample_size": 63,
+    "sample_size": 64,
     "median_monthly_per_sqm": 4.17,
-    "q1_monthly_per_sqm": 3.55,
-    "q3_monthly_per_sqm": 5.23
+    "q1_monthly_per_sqm": 3.56,
+    "q3_monthly_per_sqm": 5.22
    }
   },
   {
@@ -110,10 +110,10 @@
    }
   }
  ],
- "total_listings": 646,
+ "total_listings": 647,
  "furnished_count": 191,
  "unfurnished_count": 6,
- "regular_count": 455,
- "unknown_furnishing_count": 449,
+ "regular_count": 456,
+ "unknown_furnishing_count": 450,
  "top_per_type": 10
 }
