@@ -1,8 +1,8 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "segment": "middle_class",
  "segment_ar": "الطبقة المتوسطة",
- "total_middle_class_listings": 247,
+ "total_middle_class_listings": 248,
  "top_limit": 10,
  "price_min": 35000,
  "price_max": 150000,
@@ -11,25 +11,25 @@
  "areas": [
   {
    "name": "الجبيهة",
-   "med": 546,
-   "n": 122,
-   "q1": 474,
+   "med": 550,
+   "n": 123,
+   "q1": 475,
    "q3": 616,
    "tier": "متوسطة"
   },
   {
    "name": "تلاع العلي",
-   "med": 582,
+   "med": 567,
    "n": 55,
-   "q1": 480,
-   "q3": 643,
+   "q1": 473,
+   "q3": 639,
    "tier": "متوسطة"
   },
   {
    "name": "شفا بدران",
    "med": 472,
    "n": 69,
-   "q1": 441,
+   "q1": 439,
    "q3": 500,
    "tier": "متوسطة"
   }
