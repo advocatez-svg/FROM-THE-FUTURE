@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "areas": [
   {
    "name": "عبدون"
@@ -22,16 +22,16 @@
   {
    "name": "دير غبار",
    "furnished": {
-    "sample_size": 65,
-    "median_monthly_per_sqm": 5.95,
+    "sample_size": 66,
+    "median_monthly_per_sqm": 5.97,
     "q1_monthly_per_sqm": 5.0,
-    "q3_monthly_per_sqm": 6.82
+    "q3_monthly_per_sqm": 6.83
    },
    "regular": {
-    "sample_size": 88,
-    "median_monthly_per_sqm": 5.23,
-    "q1_monthly_per_sqm": 3.96,
-    "q3_monthly_per_sqm": 7.18
+    "sample_size": 87,
+    "median_monthly_per_sqm": 5.3,
+    "q1_monthly_per_sqm": 4.01,
+    "q3_monthly_per_sqm": 7.32
    }
   },
   {
@@ -111,9 +111,9 @@
   }
  ],
  "total_listings": 641,
- "furnished_count": 198,
+ "furnished_count": 199,
  "unfurnished_count": 6,
- "regular_count": 443,
- "unknown_furnishing_count": 437,
+ "regular_count": 442,
+ "unknown_furnishing_count": 436,
  "top_per_type": 10
 }
