@@ -1,8 +1,8 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "segment": "middle_class",
  "segment_ar": "الطبقة المتوسطة",
- "total_middle_class_listings": 235,
+ "total_middle_class_listings": 239,
  "top_limit": 10,
  "price_min": 35000,
  "price_max": 150000,
@@ -11,18 +11,18 @@
  "areas": [
   {
    "name": "الجبيهة",
-   "med": 542,
-   "n": 126,
-   "q1": 473,
+   "med": 538,
+   "n": 128,
+   "q1": 459,
    "q3": 616,
    "tier": "متوسطة"
   },
   {
    "name": "تلاع العلي",
-   "med": 500,
-   "n": 37,
-   "q1": 467,
-   "q3": 595,
+   "med": 514,
+   "n": 39,
+   "q1": 462,
+   "q3": 627,
    "tier": "متوسطة"
   },
   {
