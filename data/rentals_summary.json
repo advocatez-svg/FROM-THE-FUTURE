@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "areas": [
   {
    "name": "عبدون"
@@ -110,10 +110,10 @@
    }
   }
  ],
- "total_listings": 641,
+ "total_listings": 640,
  "furnished_count": 197,
  "unfurnished_count": 6,
- "regular_count": 444,
- "unknown_furnishing_count": 438,
+ "regular_count": 443,
+ "unknown_furnishing_count": 437,
  "top_per_type": 10
 }
